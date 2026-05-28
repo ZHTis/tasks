@@ -1,0 +1,23 @@
+# 本地历史记录
+.history/
+
+# VS Code 配置
+.vscode/
+
+# 数据文件（通常不上传）
+data/
+
+# 日志
+logs/
+# pyinstaller 生成的文件
+dist/
+build/
+*.exe
+*.zip
+*.pkg
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
